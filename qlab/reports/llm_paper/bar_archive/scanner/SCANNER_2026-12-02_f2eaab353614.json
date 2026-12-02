@@ -1,0 +1,7 @@
+{
+  "content_sha256": "f2eaab35361445492e7e6e4235ea73610f07cf9b8da38bf8f00add9b3bb0d791",
+  "note": "非轮次日扫描机制已成功执行；此后轮次不再适用首份归档前的一次性回补授权。",
+  "report_sha256": "92cddc92d4a153ba45a6ec9757fc373c1e2d48a5ff6603c9d4c111767c243797",
+  "scan_date": "2026-12-02",
+  "schema": "llm_paper_archive_scanner_state/v1"
+}
